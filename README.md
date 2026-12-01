@@ -1,35 +1,35 @@
-# Welcome to the profile of Julian
+# Julian - Welcome to my profile
 
-### Technical Solutions · Product & Business Development
+### Strategy · Operations · Technology · Entrepreneurship
 
 **Deeptech · AI · Industrial Software · RF & Sensing · Defence & Space · Technology & Investment Research**
 
-I work across technology, business development and product strategy, with a particular interest in systems that solve difficult industrial and operational problems.
+I work across technology, business development and product strategy, with a particular interest in systems that solve difficult industrial and operational problems. I explore how AI, data and complex systems can improve decision-making, operational performance and business outcomes.
 
-I bring experience from operational environments in the French Navy, strategic and competitive intelligence, industrial business development, entrepreneurship and hands-on software prototyping. I am particularly interested in turning demanding domain requirements into **well-scoped technical solutions, reproducible prototypes, and products customers can actually use**.
+My background spans military operations and intelligence, strategic and competitive intelligence, industrial business development and deep-tech entrepreneurship. I am particularly interested in turning demanding domain requirements into **well-scoped technical solutions, reproducible prototypes, and products customers can actually use**.
 
-I now build and investigate software projects in AI, radio-frequency systems, simulation and industrial intelligence. Alongside this work, I publish research on early-stage technology companies, markets and venture investment opportunities.
+I now build and investigate software projects in AI, embedded systems, simulation and industrial intelligence. I would like to bridge the gap between technological capabilities and real-world operational needs.
 
 *Connecting complex operational problems with practical technology and commercial outcomes.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-buzare)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nailuJ-dev?tab=repositories)
 
-## Technical toolkit
+## Focus areas
 
-| Domain | Areas I work with |
-| --- | --- |
-| Software | Rust, Python, APIs, modular architecture, CLI and service design |
-| AI & data | Applied ML workflows, agentic systems, data processing, evaluation and reproducible experiments |
-| Industrial systems | RF/sensing concepts, edge computing, simulation, digital twins, operational requirements |
-| Engineering practices | Threat modelling, tests and CI/CD workflows, benchmark design, documentation and reproducibility |
-| Business & product | Discovery, solution scoping, product positioning, technical partnerships, industrial B2B sales |
+- AI deployment and operational transformation
+- Embedded systems and deeptech technologies
+- Decision intelligence and data-driven strategy
+- Enterprise data, knowledge graphs and ontologies
+- Customer discovery and solution design
+- Complex systems and critical infrastructure
+- Technology adoption and value realisation
 
 ## How I approach engineering
 
 1. Start with a measurable user problem and its operational constraints.
 2. Make assumptions, interfaces, risks and acceptance criteria explicit.
-3. Build a small reproducible path before scaling the architecture.
+3. Build a small and practical solutions path before scaling the architecture.
 4. Separate synthetic demos from real-world validation.
 5. Document limitations and make evidence inspectable.
 
@@ -86,11 +86,7 @@ My research focuses on technical differentiation, customer adoption, market stru
 
 ## What I am interested in
 
-**Areas of interest:** Solutions Engineering · Technical Product Management · Technical Program Management · Industrial AI · Edge Computing · RF & Sensing · Secure Agentic Systems · Digital Twins
-
-Solutions engineering, technical business development, product strategy, strategic partnerships and deeptech venture investment.
-
-Based in France. Open to international collaboration and professional opportunities (Nordics & USA especially).
+Based in France. Open to international opportunities in deployment strategy, solutions engineering and technology-driven transformation (Nordics & USA for example).
 
 **[Connect on LinkedIn](https://www.linkedin.com/in/julian-buzare)** · **[Browse repositories](https://github.com/nailuJ-dev?tab=repositories)**
 
