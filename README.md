@@ -1,4 +1,4 @@
-# Julian - Welcome to my profile
+# Welcome to my profile
 
 ### Strategy · Operations · Technology · Entrepreneurship
 
