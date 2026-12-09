@@ -1,93 +1,27 @@
-# Welcome to my profile
+# Systems engineering & applied AI
 
-### Strategy · Operations · Technology · Entrepreneurship
+I build software for physical and operational systems, with an emphasis on **Rust, Python, signal processing, simulation and reliable AI execution**.
 
-**Deeptech · AI · Industrial Software · RF & Sensing · Defence & Space · Technology & Investment Research**
+My work focuses on the interfaces between software and the physical world: how to represent complex systems, extract useful information from imperfect observations, and make automated decisions inspectable and testable.
 
-I work across technology, business development and product strategy, with a particular interest in systems that solve difficult industrial and operational problems. I explore how AI, data and complex systems can improve decision-making, operational performance and business outcomes.
+## Selected engineering work
 
-My background spans military operations and intelligence, strategic and competitive intelligence, industrial business development and deep-tech entrepreneurship. I am particularly interested in turning demanding domain requirements into **well-scoped technical solutions, reproducible prototypes, and products customers can actually use**.
+| Project | Technical focus |
+| --- | --- |
+| [spectra-sim](https://github.com/nailuJ-dev/spectra-sim) | RF and sensing simulation, propagation models, deterministic replay and synthetic ground truth. |
+| [anderion-sigint-ml](https://github.com/nailuJ-dev/anderion-sigint-ml) | Rust primitives for RF feature extraction, signal classification, open-set recognition and anomaly detection. |
+| [aegisflow](https://github.com/nailuJ-dev/aegisflow) | Policy enforcement for AI agents, scoped capabilities, explicit authorisation and auditable tool execution. |
+| [software-engineering-agent-kit](https://github.com/nailuJ-dev/software-engineering-agent-kit) | Repository-scoped agent orchestration, reusable engineering skills and evaluation workflows. |
+| [pqc-ct-ci](https://github.com/nailuJ-dev/pqc-ct-ci) | Statistical analysis of timing distributions and reproducible cryptographic regression evidence. |
 
-I now build and investigate software projects in AI, embedded systems, simulation and industrial intelligence. I would like to bridge the gap between technological capabilities and real-world operational needs.
+## Engineering principles
 
-*Connecting complex operational problems with practical technology and commercial outcomes.*
+- Specify interfaces, invariants and failure modes before expanding a system.
+- Prefer deterministic tests, reproducible experiments and explicit evaluation criteria.
+- Treat authorisation, auditability and human oversight as architectural requirements.
+- Measure the workflow, not just the performance of an isolated component.
+- Distinguish reference implementations and synthetic benchmarks from field-validated systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-buzare)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nailuJ-dev?tab=repositories)
+Each repository documents its own implementation, tests, assumptions and validation limits. The projects are at different stages of maturity.
 
-## Focus areas
-
-- AI deployment and operational transformation
-- Embedded systems and deeptech technologies
-- Decision intelligence and data-driven strategy
-- Enterprise data, knowledge graphs and ontologies
-- Customer discovery and solution design
-- Complex systems and critical infrastructure
-- Technology adoption and value realisation
-
-## How I approach engineering
-
-1. Start with a measurable user problem and its operational constraints.
-2. Make assumptions, interfaces, risks and acceptance criteria explicit.
-3. Build a small and practical solutions path before scaling the architecture.
-4. Separate synthetic demos from real-world validation.
-5. Document limitations and make evidence inspectable.
-
-## Investment research
-
-I publish independent research on European deeptech, including:
-
-- Defence technology and dual-use markets
-- Autonomous systems and robotics
-- Industrial AI and physical infrastructure
-- European technology ecosystems
-- Startup business models, technical due diligence and venture economics
-
-My research focuses on technical differentiation, customer adoption, market structure, competitive advantage and investment risks.
-
-*Investment research represents independent analysis, not investment advice.*
-
-## Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/anderion-sigint-ml">anderion-sigint-ml</a></h3>
-      Rust primitives for RF signal analysis, feature extraction, open-set recognition and anomaly detection. Reference implementation; synthetic-fixture metrics are not field-validation results.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/spectra-sim">spectra-sim</a></h3>
-      Reproducible RF, sensing and propagation simulation with configurable scenarios, synthetic ground truth and physics-informed models.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/aegisflow">aegisflow</a></h3>
-      A policy runtime for agentic systems with explicit authorization boundaries, limited capabilities and auditable decisions.
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/software-engineering-agent-kit">software-engineering-agent-kit</a></h3>
-      Repository-scoped agents, engineering skills and playbooks for repeatable, security-minded software delivery.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/anderion-cuas-ml">anderion-cuas-ml</a></h3>
-      Multisensor sensing and tracking research components for radar, RF and cooperative airspace observations.
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/nailuJ-dev/pqc-ct-ci">pqc-ct-ci</a></h3>
-      Reproducible timing-distribution analysis and regression evidence for cryptographic implementations.
-    </td>
-  </tr>
-</table>
-
-> **Evidence first:** These repositories include a mix of prototypes and reference implementations. Consult each repository for its actual test coverage, CI results, reproducibility instructions, limits, and validation status. Synthetic results should not be mistaken for measured field performance.
-
-## What I am interested in
-
-Based in France. Open to international opportunities in deployment strategy, solutions engineering and technology-driven transformation (Nordics & USA for example).
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/julian-buzare)** · **[Browse repositories](https://github.com/nailuJ-dev?tab=repositories)**
-
-<div align="center">
+[Browse repositories](https://github.com/nailuJ-dev?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/julian-buzare)
